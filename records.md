@@ -1,6 +1,6 @@
 # HBK Betting Edge current records
 
-Updated: Dec 31, 2026, 2:10 AM ET (results through Tue Dec 29)
+Updated: Dec 31, 2026, 8:13 AM ET (results through Tue Dec 29)
 
 Every free pick logged in public, wins and losses. Each record is kept separate.
 
