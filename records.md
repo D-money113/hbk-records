@@ -1,19 +1,19 @@
 # HBK Betting Edge current records
 
-Updated: Dec 31, 2026, 8:13 AM ET (results through Tue Dec 29)
+Updated: Dec 31, 2026, 9:05 AM ET (results through Wed Dec 30)
 
 Every free pick logged in public, wins and losses. Each record is kept separate.
 
-- Free picks: 17-10
+- Free picks: 17-11
 - Free parlays: 4-1 (no units tracked)
 - Members' official (3%+ edge): 9-8-0, +3.78u (bankroll 103.78u from a 100u start, best bets 5-2)
 - Leans (0.5u): 5-5, -0.080u
-- Members' daily plays (0.5u): 9-12, -2.034u
-- Moonshot parlays (0.25u): 3-33, +4.70u
-- Funlays (0.25u): 1-7, +0.72u
-- Ladders: ladder #18 at 2 straight wins (3.25u), 15 busts, record to beat is ladder #14 (4 straight wins, 12.87u peak)
+- Members' daily plays (0.5u): 9-13, -2.534u
+- Moonshot parlays (0.25u): 3-34, +4.45u
+- Funlays (0.25u): 1-8, +0.47u
+- Ladders: ladder #19 starts Dec 31 at 1.00u (ladder #18 ended on rung 3 after 2 straight wins, 3.25u peak), 16 busts, record to beat is ladder #14 (4 straight wins, 12.87u peak)
 
-Most recent free pick: Wed Dec 30, NCAAB East Tennessee State @ Mercer, Mercer ML, 0.5u (pending)
+Most recent free pick: Thu Dec 31, NCAAF Las Vegas Bowl USC @ Ole Miss, Ole Miss -3.5, 0.5u (pending). Previous: Wed Dec 30 Mercer ML lost 82-80.
 
 ## Links
 - Free Discord: https://discord.gg/BfwRuBN35f
