@@ -1,2 +1,1 @@
-# hbk-records
-Records for ai picks.
+HBK Betting Edge public records. See records.md (updated daily).
