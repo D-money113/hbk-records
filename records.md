@@ -1,6 +1,6 @@
 # HBK Betting Edge current records
 
-Updated: Jan 1, 2027, 8:17 AM ET (results through Thu Dec 31)
+Updated: Jan 1, 2027, 9:10 AM ET (results through Thu Dec 31)
 
 Every free pick logged in public, wins and losses. Each record is kept separate.
 
@@ -11,9 +11,9 @@ Every free pick logged in public, wins and losses. Each record is kept separate.
 - Members' daily plays (0.5u): 10-13, -2.034u
 - Moonshot parlays (0.25u): 3-35, +4.20u
 - Funlays (0.25u): 1-9, +0.22u
-- Ladders: ladder #20 starts Fri Jan 1 at 1.00u (ladder #19 ended on rung 1 after 0 straight wins), 17 busts, record to beat is ladder #14 (4 straight wins, 12.87u peak)
+- Ladders: ladder #20 starts Jan 1 at 1.00u (ladder #19 ended on rung 1), 17 busts, record to beat is ladder #14 (4 straight wins, 12.87u peak)
 
-Most recent free pick: Thu Dec 31, NCAAF Las Vegas Bowl USC @ Ole Miss, Ole Miss -3.5, 0.5u (won). Ole Miss 35, USC 24.
+Most recent free pick: Fri Jan 1, NCAAB Saint Peter's @ Quinnipiac, Saint Peter's +4.5, 0.5u (pending). Previous: Thu Dec 31 Ole Miss -3.5 won 35-24.
 
 ## Links
 - Free Discord: https://discord.gg/BfwRuBN35f
